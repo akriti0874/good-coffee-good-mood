@@ -1,0 +1,460 @@
+/* BLOOM & BREW - simple HTML and CSS capstone project */
+
+/* 1. Basic settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #44372f;
+    background-color: #fffaf5;
+    line-height: 1.6;
+}
+
+:root {
+    --brown: #795548;
+    --dark: #44372f;
+    --cream: #fffaf5;
+    --pink: #f3e2d8;
+}
+
+/* 2. Navigation bar - Flexbox */
+header {
+    background-color: #fffaf5;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--dark);
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #bd8069;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #bd8069;
+}
+
+.nav-btn {
+    background-color: var(--brown);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* 3. Hero section */
+.hero {
+    background-color: #f3e2d8;
+    padding: 70px 8%;
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.small-title {
+    color: #a56e59;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: var(--dark);
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a56e59;
+}
+
+.intro {
+    color: #76675e;
+    max-width: 390px;
+    margin-bottom: 28px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: var(--brown);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 23px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #5d4037;
+    transform: translateY(-3px);
+}
+
+.hero-photo {
+    width: 43%;
+    position: relative;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 48% 48% 15px 15px;
+}
+
+.photo-note {
+    position: absolute;
+    bottom: 18px;
+    left: -25px;
+    background-color: white;
+    padding: 12px 18px;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px #00000015;
+    font-size: 13px;
+}
+
+/* 4. Common section spacing */
+.section {
+    padding: 85px 8%;
+}
+
+/* 5. About section - Flexbox */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-photo,
+.about-text {
+    flex: 1;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text h2,
+.contact-text h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.about-text > p:not(.small-title) {
+    color: #76675e;
+    margin-bottom: 20px;
+}
+
+.text-link {
+    color: #a56e59;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* 6. Menu section - CSS Grid */
+.menu-section {
+    background-color: #f8eee8;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.section-heading > p:last-child {
+    color: #76675e;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #00000012;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.menu-info {
+    padding: 20px;
+}
+
+.menu-info h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.menu-info p {
+    color: #887970;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.menu-info strong {
+    color: #a56e59;
+}
+
+/* 7. Quote section */
+.quote-section {
+    background-color: #795548;
+    color: white;
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.quote-section p {
+    font-size: 30px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.quote-section span {
+    color: #f0d9cc;
+    font-size: 13px;
+}
+
+/* 8. Contact section */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.contact-text,
+.contact-form {
+    flex: 1;
+}
+
+.contact-text > p:not(.small-title) {
+    color: #76675e;
+    margin-bottom: 12px;
+}
+
+.email {
+    color: #a56e59 !important;
+    font-weight: bold;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #0000000c;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid #e8ddd6;
+    border-radius: 7px;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #d9b5a4;
+}
+
+.contact-form button {
+    margin-top: 8px;
+}
+
+.form-note {
+    color: #887970;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* 9. Footer */
+footer {
+    background-color: #44372f;
+    color: white;
+    padding: 28px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer p,
+.back-top {
+    color: #e5d5cc;
+    font-size: 12px;
+}
+
+.back-top {
+    text-decoration: none;
+}
+
+/* 10. Tablet screen */
+@media (max-width: 800px) {
+    .hero {
+        padding: 55px 6%;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .about,
+    .contact {
+        gap: 30px;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+}
+
+/* 11. Mobile screen */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        order: 3;
+    }
+
+    .hero,
+    .about,
+    .contact {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-photo {
+        width: 100%;
+    }
+
+    .hero-photo img {
+        height: 280px;
+    }
+
+    .about-photo img {
+        height: 260px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .about-text h2,
+    .contact-text h2 {
+        font-size: 32px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card img {
+        height: 230px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
