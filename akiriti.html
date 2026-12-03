@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akirti Verma | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #fff7fc;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background: #8e44ad;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffb6d9;
+}
+
+/* Home */
+.home {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #fbc2eb, #d9c2ff);
+    padding: 30px;
+}
+
+.home h1 {
+    font-size: 50px;
+    color: #762c91;
+    animation: fadeIn 1.5s;
+}
+
+.home h2 {
+    margin: 15px;
+    font-size: 25px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8e44ad;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d63384;
+    transform: scale(1.05);
+}
+
+/* Sections */
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #8e44ad;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    width: 230px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #8e44ad20;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #8e44ad40;
+}
+
+.card h3 {
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills {
+    background: #fce4f2;
+}
+
+/* Contact */
+.contact {
+    background: #fce4f2;
+}
+
+.contact p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background: #8e44ad;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">Akirti Verma</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section class="home" id="home">
+
+    <h1>Hello, I'm Akirti Verma</h1>
+
+    <h2>Welcome to My Portfolio</h2>
+
+    <p>Student | Creative Learner | Future Web Developer</p>
+
+    <a href="#about" class="btn">Explore More</a>
+
+    <a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! My name is Akirti Verma.
+        I am a student at Kyar Mangalam.
+        I am passionate about technology,
+        creativity and learning new skills.
+        I enjoy creating beautiful websites
+        using HTML, CSS and JavaScript.
+        My dream is to become a successful
+        web developer in the future.
+    </p>
+
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Creating the structure of websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing beautiful webpages.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Making websites interactive.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio website.</p>
+        </div>
+
+        <div class="card">
+            <h3>Calculator</h3>
+            <p>A simple calculator project.</p>
+        </div>
+
+        <div class="card">
+            <h3>Landing Page</h3>
+            <p>A beautiful responsive webpage.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p><b>Name:</b> Akirti Verma</p>
+
+    <p><b>Education:</b> Student</p>
+
+    <button class="btn" onclick="sayHello()">
+        Say Hello!
+    </button>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Akirti Verma | All Rights Reserved</p>
+    <p>Made with ❤️ by Akirti Verma</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+
+function sayHello() {
+    alert("Thank you for visiting Akirti Verma's Portfolio! 💜");
+}
+
+</script>
+
+</body>
+</html>
